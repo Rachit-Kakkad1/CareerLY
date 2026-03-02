@@ -12,3 +12,4 @@ session_destroy();
 header("location: main.php");
 exit;
 ?>
+
