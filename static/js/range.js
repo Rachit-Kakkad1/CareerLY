@@ -8,3 +8,4 @@ $(function() {
 		$('h4').css({'transform': 'translateX(-50%) scale(' + (1+(rangePercent/100)) + ')', 'left': rangePercent+'%'});
 	});
 });
+
